@@ -1,0 +1,167 @@
+@charset "utf-8";
+
+body {
+    /* font-family: ; */
+}
+
+.margin-0-auto {
+    width: 1120px;
+    margin: 0 auto;
+}
+
+header {
+    width: 100%;
+    background-color: white;
+    height: 120px;
+    border-bottom: 1px solid #ccc;
+}
+.header-content {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.header-content .header-top-row {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+.header-content .header-top-row .header-logo {
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+.header-content .header-top-row .header-logo svg {
+    width: 60px;
+}
+.header-content .header-top-row .header-login {
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.header-content .header-top-row .header-login .header-search {
+    display: flex;
+    align-items: center;
+}
+.header-content .header-top-row .header-login .header-search span {
+    background-color: #eee;
+    color: #888;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 36px;
+    width: 36px;
+    font-size: 24px;
+    border-radius: 6px 0 0 6px;
+}
+.header-content .header-top-row .header-login .header-search input {
+    color: #888;
+    background-color: #eee;
+    width: 200px;
+    height: 36px;
+    font-size: 16px;
+    border-style: none;
+    border-radius: 0 6px 6px 0;
+}
+.header-content .header-top-row .header-login .header-search input:focus {
+    outline: none;
+}
+.header-content .header-top-row .header-login a {
+    font-weight: 500;
+    margin-left: 30px;
+    font-size: 14px;
+}
+
+.header-content .header-bottom-row {
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+.header-content .header-bottom-row .header-categories, .header-content .header-bottom-row .header-all-categories{
+    width: 50%;
+    height: 100%;
+}
+.header-content .header-bottom-row .header-categories>ul, .header-content .header-bottom-row .header-all-categories>ul {
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.header-content .header-bottom-row .header-categories>ul>li {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-right: 20px;
+    border-radius: 100px;
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 19px;
+    letter-spacing: -0.01em;
+}
+.header-content .header-bottom-row .header-all-categories>ul>li {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    border-radius: 100px;
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 19px;
+    letter-spacing: -0.01em;
+}
+.header-content .header-bottom-row .header-categories>ul>li>a>.ridi-shop-new {
+    font-size: x-small;
+    line-height: 10px;
+    color: #ff3d24;
+    position: relative;
+    top: -10px;
+}
+.header-content .header-bottom-row .material-symbols-outlined {
+    line-height: 19px;
+    font-size: 19px;
+    position: relative;
+    top: 4px;
+}
+.header-content .header-bottom-row .header-categories>ul>li:hover {
+    opacity: 0.5;
+}
+.header-content .header-bottom-row .header-all-categories {
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+footer {
+    width: 100%;
+    background-color: white;
+    height: 350px;
+    border-top: 1px solid #ccc;
+}
+.footer-content {
+    height: 100%;
+    background-color: pink;
+    padding: 20px 0;
+}
+.footer-content .footer-informational {
+    display: flex;
+    height: 60%;
+}
+.footer-content .footer-informational .footer-informational-item {
+    height: 100%;
+    flex-grow: 1;
+    background-color: brown;
+}
+.footer-content .footer-informational .footer-informational-item:nth-of-type(even) {
+    height: 100%;
+    flex-grow: 1;
+    background-color: white;
+}
+.footer-content .footer-informational .footer-informational-item:last-of-type {
+    flex-grow: 2;
+}
