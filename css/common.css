@@ -155,7 +155,14 @@ footer {
 .footer-content .footer-informational .footer-informational-item {
     height: 100%;
     flex-grow: 1;
-    background-color: brown;
+}
+.footer-content .footer-informational .footer-informational-item .footer-informational-customer {
+    color: #333;
+    font-weight: 700;
+}
+.footer-content .footer-informational .footer-informational-item .footer-informational-customer li {
+    display: flex;
+    align-items: center;
 }
 .footer-content .footer-informational .footer-informational-item:nth-of-type(even) {
     height: 100%;
