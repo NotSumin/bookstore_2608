@@ -140,35 +140,131 @@ header {
 footer {
     width: 100%;
     background-color: white;
-    height: 350px;
+    height: auto;
+    max-height: 340px;
     border-top: 1px solid #ccc;
 }
 .footer-content {
     height: 100%;
-    background-color: pink;
     padding: 20px 0;
+    color: #333;
 }
 .footer-content .footer-informational {
     display: flex;
-    height: 60%;
+    height: 140px;
+    margin-bottom: 20px;
 }
 .footer-content .footer-informational .footer-informational-item {
     height: 100%;
     flex-grow: 1;
 }
 .footer-content .footer-informational .footer-informational-item .footer-informational-customer {
-    color: #333;
     font-weight: 700;
 }
-.footer-content .footer-informational .footer-informational-item .footer-informational-customer li {
+.footer-content .footer-informational .footer-informational-item .footer-informational-customer li a {
     display: flex;
     align-items: center;
+    margin-bottom: 16px;
+    font-size: 12px;
+    line-height: 12px;
 }
-.footer-content .footer-informational .footer-informational-item:nth-of-type(even) {
-    height: 100%;
-    flex-grow: 1;
-    background-color: white;
+.footer-content .footer-informational .footer-informational-item .footer-informational-customer li a:hover {
+    opacity: 0.5;
+}
+.footer-content .footer-informational .footer-informational-item .footer-informational-standard-header {
+    margin-bottom: 6px;
+    font-size: 12px;
+    line-height: 24px;
+    font-weight: 700;
+}
+.footer-content .footer-informational .footer-informational-item .footer-informational-standard-list li a {
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+.footer-content .footer-informational .footer-informational-item .footer-informational-standard-list li a:hover {
+    opacity: 0.5;
+}
+.footer-content .footer-informational .footer-informational-item .footer-informational-standard-list li a svg {
+    color: #1E9EFF;
 }
 .footer-content .footer-informational .footer-informational-item:last-of-type {
     flex-grow: 2;
+    display: flex;
+    justify-content: flex-end;
+}
+.footer-content .footer-informational .footer-informational-item:last-of-type .footer-informational-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    box-shadow: #333 0 0 2px;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+}
+.footer-content .footer-informational .footer-informational-item:last-of-type .footer-informational-icon a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-content .footer-credits .footer-credits-dropdown {
+    height: 24px;
+    color: #333;
+    user-select: none;
+    background: none;
+    border: none;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 14px;
+    letter-spacing: -0.01em;
+    margin-bottom: 10px;
+}
+.footer-content .footer-credits .footer-credits-dropdown:hover {
+    opacity: 0.5;
+    cursor: pointer;
+}
+.footer-content .footer-credits .footer-credits-dropdown svg {
+    rotate: 90deg;
+    font-size: 9px
+}
+
+.footer-content .footer-credits .footer-credits-dropdown-content {
+    display: none;
+    color: #333;
+    font-size: 12px;
+    letter-spacing: -0.01em;
+    width: 100%;
+}
+.footer-content .footer-credits .footer-credits-dropdown-content ul {
+    width: 610px;
+    display: flex;
+    flex-wrap: wrap;
+    font-size: 11px;
+}
+.footer-content .footer-credits .footer-credits-dropdown-content ul li {
+    margin-right: 10px;
+}
+.footer-content .footer-credits .footer-credits-dropdown-content ul li span {
+    margin-right: 10px;
+}
+
+.footer-content .footer-credits .footer-credits-navigation {
+    display: flex;
+    font-size: 11px;
+    letter-spacing: -0.01em;
+    margin-bottom: 10px;
+}
+.footer-content .footer-credits .footer-credits-navigation li a {
+    margin-right: 20px;
+}
+.footer-content .footer-credits .footer-credits-navigation li a:hover {
+    opacity: 0.5;
+}
+
+.footer-content .footer-credits div:last-of-type {
+    font-size: 11px;
+    letter-spacing: -0.01em;
+    font-weight: 500;
 }
