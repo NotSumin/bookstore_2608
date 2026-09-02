@@ -4,8 +4,27 @@
     display: flex;
 } */
 
+#back-to-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 58px;
+    height: 58px;
+    background-color: white;
+    border-radius: 50%;
+    box-shadow: #333 0 0 2px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    cursor: pointer;
+}
+#back-to-top svg {
+    width: 30px;
+    height: 30px;
+}
+
 #main-nav {
-    height: 46px;
+    height: 50px;
 }
 
 #main-nav>ul {
@@ -13,7 +32,7 @@
     height: 100%;
     align-items: center;
 }
-#main-nav>ul>li {
+#main-nav>ul>li a {
     padding: 5px 10px;
     border-radius: 100px;
     color: #333;
@@ -22,8 +41,16 @@
     line-height: 19px;
     letter-spacing: -0.01em;
 }
-#main-nav>ul>li:hover {
+#main-nav>ul>li a:hover {
     opacity: 0.5;
+}
+#main-nav>ul>li a.active {
+    background-color: #1e9eff;
+    color: white;
+}
+#main-nav>ul>li a.active:hover {
+    cursor: default;
+    opacity: 1;
 }
 
 .title-row {
@@ -66,6 +93,7 @@
     height: 430px;
     background-color: white;
     position: relative;
+    margin-bottom: 20px;
 }
 #main-slider .swiper-slide {
     display: flex;
@@ -195,6 +223,7 @@
 .main-ranked {
     height: 460px;
     position: relative;
+    margin-bottom: 20px;
 }
 .main-ranked .ranking-chart {
     width: 100%;
@@ -261,6 +290,10 @@
     font-size: small;
     color: #888;
     margin-top: 2px;
+    white-space: nowrap;
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 .book-author a {
     color: #888;
@@ -283,6 +316,7 @@
 .main-recommended {
     height: 430px;
     position: relative;
+    margin-bottom: 20px;
 }
 .main-recommended .recommended-chart {
     width: 100%;
@@ -310,8 +344,22 @@
     text-align: left;
 }
 
+.ridi-only {
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 5px 0 5px 0;
+    width: 60px;
+    height: 30px;
+    position: absolute;
+    padding: 2px;
+}
+.ridi-only svg {
+    width: 49px;
+    height: 16px;
+}
+
 .main-promotions {
     height: 180px;
+    margin-bottom: 20px;
 }
 .main-promotions .promotions-view {
     display: flex;
@@ -327,7 +375,7 @@
     display: flex;
     justify-content: center;
 }
-.main-promotions .promotions-view .promotions-item .promotions-item-content .promotions-event-text {
+.main-promotions .promotions-view .promotions-item .promotions-item-content .promotions-event-desc {
     width: 218px;
     height: 90px;
     display: flex;
@@ -337,7 +385,7 @@
     font-size: 15px;
     font-weight: 600;
 }
-.main-promotions .promotions-view .promotions-item .promotions-item-content .promotions-event-text p {
+.main-promotions .promotions-view .promotions-item .promotions-item-content .promotions-event-desc p {
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;  
@@ -361,8 +409,13 @@
 }
 
 .main-special-promotions {
-    height: 340px;
-    background-color: aliceblue;
+    height: 290px;
+    margin-bottom: 20px;
+    position: relative;
+}
+.main-special-promotions .swiper-slide {
+    display: flex;
+    justify-content: space-between;
 }
 .main-special-promotions .promotions-view {
     display: flex;
@@ -371,17 +424,112 @@
 .main-special-promotions .promotions-view .promotions-item {
     width: 368px;
     height: 100%;
-    background-color: pink;
 }
-.main-special-promotions .promotions-view .promotions-item .promotions-img {
-    height: 158px;
-    background-color: teal;
+.main-special-promotions .promotions-view .promotions-item .promotions-item-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
-.main-special-promotions .promotions-view .promotions-item .promotions-desc {
-    height: 118px;
-    background-color: coral;
+.main-special-promotions .promotions-view .promotions-item .promotions-item-content .promotions-img {
+    position: absolute;
+    width: 96px;
+    height: 150px;
+}
+.main-special-promotions .promotions-view .promotions-item .promotions-item-content .promotions-img img {
+    width: 96px;
+    height: 150px;
+    border-radius: 5px 5px 0 0;
+}
+.main-special-promotions .promotions-view .promotions-item .promotions-item-content .promotions-img-bg {
+    width: 100%;
+    height: 90px;
+    margin-top: 60px;
+}
+.main-special-promotions .promotions-view .promotions-item .promotions-item-content .promotions-desc {
+    width: 100%;
+    height: 90px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+.main-special-promotions .promotions-view .promotions-item .promotions-item-content .promotions-desc .promotions-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;  
+    width: 70%;
+    max-height: 50px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 15px;
+    font-weight: 500;
+}
+.main-special-promotions .promotions-view .promotions-item .promotions-item-content .promotions-desc .promotions-author {
+    white-space: nowrap;
+    width: 70%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: small;
+    color: #888;
+    margin-top: 4px;
+}
+
+
+.main-misc {
+    height: 500px;
+    margin-bottom: 20px;
+    position: relative;
+}
+.main-misc .misc-view {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 430px;
+}
+.main-misc .misc-view .misc-item {
+    width: 216px;
+    height: 430px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    border-radius: 5px;
+}
+.main-misc .misc-view .misc-item .misc-item-content {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+}
+.main-misc .misc-view .misc-item .misc-item-content .misc-desc {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 50%;
+    border-radius: 0 0 5px 5px;
+    color: white;
+}
+.main-misc .misc-view .misc-item .misc-item-content .misc-desc .misc-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;  
+    width: 206px;
+    max-height: 135px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 900;
+}
+.main-misc .misc-view .misc-item .misc-item-content .misc-desc .misc-author {
+    white-space: nowrap;
+    width: 206px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 900;
 }

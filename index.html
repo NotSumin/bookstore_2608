@@ -14,6 +14,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
 </head>
 <body>
+    <div id="back-to-top"><svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="none" viewBox="0 0 30 30" aria-label="맨 위로 스크롤"><path fill="currentColor" fill-rule="evenodd" d="M6.582 13.436a.8.8 0 0 1-1.164-1.098l9-9.54a.8.8 0 0 1 1.164 0l9 9.54a.8.8 0 1 1-1.164 1.098L15.8 5.36v20.483a.8.8 0 1 1-1.6 0V5.36z" clip-rule="evenodd"></path></svg></div>
     <div id="wrap">
         <header>
             <div class="header-content margin-0-auto">
@@ -37,9 +38,9 @@
                             <li><a href="#">만화</a></li>
                             <li><a href="#">웹툰</a></li>
                             <li><a href="#">웹소설</a></li>
-                            <li><a href="#">도서</a></li>
-                            <li><a href="#">리디샵<span class="ridi-shop-new">N</span></a></li>
-                            <li><a href="#">셀렉트<span class="material-symbols-outlined">open_in_new</span></a></li>
+                            <li><a href="#" class="active">도서</a></li>
+                            <li><a href="">리디샵<span class="ridi-shop-new">N</span></a></li>
+                            <li><a href="" target="_blank">셀렉트<span class="material-symbols-outlined">open_in_new</span></a></li>
                         </ul>
                     </div>
                     <div class="header-all-categories">
@@ -53,7 +54,7 @@
         </header>
         <nav id="main-nav" class="margin-0-auto">
             <ul>
-                <li><a href="#">추천</a></li>
+                <li><a href="#" class="active">추천</a></li>
                 <li><a href="#">기획전</a></li>
                 <li><a href="#">소설</a></li>
                 <li><a href="#">인문/사회/역사</a></li>
@@ -524,21 +525,21 @@
                 <a href="#"><h4>더보기</h4></a>
             </div>
             <div class="promotions-view">
-                <div  class="promotions-item">
+                <div class="promotions-item">
                     <a href="#"class="promotions-item-content">
-                        <div class="promotions-event-text"><p></p></div>
+                        <div class="promotions-event-desc"><p></p></div>
                         <div class="promotions-event-img"><img src=""></div>
                     </a>
                 </div>
-                <div  class="promotions-item">
+                <div class="promotions-item">
                     <a href="#"class="promotions-item-content">
-                        <div class="promotions-event-text"><p></p></div>
+                        <div class="promotions-event-desc"><p></p></div>
                         <div class="promotions-event-img"><img src=""></div>
                     </a>
                 </div>
-                <div  class="promotions-item">
+                <div class="promotions-item">
                     <a href="#"class="promotions-item-content">
-                        <div class="promotions-event-text"><p></p></div>
+                        <div class="promotions-event-desc"><p></p></div>
                         <div class="promotions-event-img"><img src=""></div>
                     </a>
                 </div>
@@ -794,36 +795,133 @@
             <div class="swiper-button-next"></div>
             <div class="swiper-button-prev"></div>
         </div>
-        <div class="main-special-promotions margin-0-auto">
+        <div id="main-special-promotions" class="main-special-promotions margin-0-auto">
             <div class="title-row">
                 <h3>지금, 리디에서만! 선 출간 신작</h3>
                 <a href="#"><h4></h4></a>
             </div>
-            <div class="promotions-view slider">
-                <div class="promotions-item">
-                    <div class="promotions-img"></div>
-                    <div class="promotions-desc">
-                        <h4>Title</h4>
-                        <p>Description</p>
+            <div class="promotions-view swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="promotions-item">
+                            <a href="#"class="promotions-item-content">
+                                <div class="promotions-img">
+                                    <img src="">
+                                </div>
+                                <div class="promotions-img-bg"></div>
+                                <div class="promotions-desc">
+                                    <p class="promotions-title"></p>
+                                    <p class="promotions-author"></p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="promotions-item">
+                            <a href="#"class="promotions-item-content">
+                                <div class="promotions-img">
+                                    <img src="">
+                                </div>
+                                <div class="promotions-img-bg"></div>
+                                <div class="promotions-desc">
+                                    <p class="promotions-title"></p>
+                                    <p class="promotions-author"></p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="promotions-item">
+                            <a href="#"class="promotions-item-content">
+                                <div class="promotions-img">
+                                    <img src="">
+                                </div>
+                                <div class="promotions-img-bg"></div>
+                                <div class="promotions-desc">
+                                    <p class="promotions-title"></p>
+                                    <p class="promotions-author"></p>
+                                </div>
+                            </a>
+                        </div>
                     </div>
-                </div>
-                <div class="promotions-item">
-                    <div class="promotions-img"></div>
-                    <div class="promotions-desc">
-                        <h4>Title</h4>
-                        <p>Description</p>
+                    <div class="swiper-slide">
+                        <div class="promotions-item">
+                            <a href="#"class="promotions-item-content">
+                                <div class="promotions-img">
+                                    <img src="">
+                                </div>
+                                <div class="promotions-img-bg"></div>
+                                <div class="promotions-desc">
+                                    <p class="promotions-title"></p>
+                                    <p class="promotions-author"></p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="promotions-item">
+                            <a href="#"class="promotions-item-content">
+                                <div class="promotions-img">
+                                    <img src="">
+                                </div>
+                                <div class="promotions-img-bg"></div>
+                                <div class="promotions-desc">
+                                    <p class="promotions-title"></p>
+                                    <p class="promotions-author"></p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="promotions-item">
+                            <a href="#"class="promotions-item-content">
+                                <div class="promotions-img">
+                                    <img src="">
+                                </div>
+                                <div class="promotions-img-bg"></div>
+                                <div class="promotions-desc">
+                                    <p class="promotions-title"></p>
+                                    <p class="promotions-author"></p>
+                                </div>
+                            </a>
+                        </div>
                     </div>
-                </div>
-                <div class="promotions-item">
-                    <div class="promotions-img"></div>
-                    <div class="promotions-desc">
-                        <h4>Title</h4>
-                        <p>Description</p>
+                    <div class="swiper-slide">
+                        <div class="promotions-item">
+                            <a href="#"class="promotions-item-content">
+                                <div class="promotions-img">
+                                    <img src="">
+                                </div>
+                                <div class="promotions-img-bg"></div>
+                                <div class="promotions-desc">
+                                    <p class="promotions-title"></p>
+                                    <p class="promotions-author"></p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="promotions-item">
+                            <a href="#"class="promotions-item-content">
+                                <div class="promotions-img">
+                                    <img src="">
+                                </div>
+                                <div class="promotions-img-bg"></div>
+                                <div class="promotions-desc">
+                                    <p class="promotions-title"></p>
+                                    <p class="promotions-author"></p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="promotions-item">
+                            <a href="#"class="promotions-item-content">
+                                <div class="promotions-img">
+                                    <img src="">
+                                </div>
+                                <div class="promotions-img-bg"></div>
+                                <div class="promotions-desc">
+                                    <p class="promotions-title"></p>
+                                    <p class="promotions-author"></p>
+                                </div>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
         </div>
-        <div id="main-recommended-new" class="main-recommended margin-0-auto ">
+        <div id="main-recommended-new" class="main-recommended margin-0-auto">
             <div class="title-row">
                 <h3>새로 나온 작품</h3>
                 <a href="#"><h4>더보기</h4></a>
@@ -934,7 +1032,7 @@
             <div class="swiper-button-next"></div>
             <div class="swiper-button-prev"></div>
         </div>
-        <div id="main-recommended-odyssey" class="main-recommended margin-0-auto ">
+        <div id="main-recommended-odyssey" class="main-recommended margin-0-auto">
             <div class="title-row">
                 <h3>오디세이랑 함께 보면 좋아요!</h3>
                 <a href="#"><h4>더보기</h4></a>
@@ -1037,6 +1135,154 @@
                                 <h4>test2</h4>
                                 <p>test</p>
                                 <p>test</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+        <div id="main-misc-novels" class="main-misc margin-0-auto">
+            <div class="title-row">
+                <h3>짧지만 강렬한 서사, 우주라이크소설</h3>
+                <a href="#"><h4></h4></a>
+            </div>
+            <div class="misc-view">
+                <div class="misc-item">
+                    <a href="#" class="misc-item-content">
+                        <div class="misc-desc"">
+                            <p class="misc-title"></p>
+                            <p class="misc-author"></p>
+                        </div>
+                    </a>
+                </div>
+                <div class="misc-item">
+                    <a href="#" class="misc-item-content">
+                        <div class="misc-desc"">
+                            <p class="misc-title"></p>
+                            <p class="misc-author"></p>
+                        </div>
+                    </a>
+                </div>
+                <div class="misc-item">
+                    <a href="#" class="misc-item-content">
+                        <div class="misc-desc"">
+                            <p class="misc-title"></p>
+                            <p class="misc-author"></p>
+                        </div>
+                    </a>
+                </div>
+                <div class="misc-item">
+                    <a href="#" class="misc-item-content">
+                        <div class="misc-desc"">
+                            <p class="misc-title"></p>
+                            <p class="misc-author"></p>
+                        </div>
+                    </a>
+                </div>
+                <div class="misc-item">
+                    <a href="#" class="misc-item-content">
+                        <div class="misc-desc"">
+                            <p class="misc-title"></p>
+                            <p class="misc-author"></p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div id="main-recommended-exclusive" class="main-recommended margin-0-auto">
+            <div class="title-row">
+                <h3>지금, 리디에서만 볼 수 있는 도서</h3>
+                <a href="#"><h4>더보기</h4></a>
+            </div>
+            <div class="recommended-chart swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
+                            </div>
+                        </div>
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
+                            </div>
+                        </div>
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
+                            </div>
+                        </div>
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
+                            </div>
+                        </div>
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
+                            </div>
+                        </div>
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
+                            </div>
+                        </div>
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
+                            </div>
+                        </div>
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
+                            </div>
+                        </div>
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
+                            </div>
+                        </div>
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
+                            </div>
+                        </div>
+                        <div class="recommended-item">
+                            <div class="recommended-book-img"></div>
+                            <div class="book-desc">
+                                <p class="book-author"><a href="#"></a></p>
+                                <p class="book-rating"><a href="#"></a></p>
                             </div>
                         </div>
                     </div>
@@ -1152,6 +1398,20 @@
             },
             spaceBetween: 10
         });
+        var main_special_promotions = new Swiper('#main-special-promotions .promotions-view', {
+            navigation: {
+                nextEl: '#main-special-promotions .swiper-button-next',
+                prevEl: '#main-special-promotions .swiper-button-prev'
+            },
+            spaceBetween: 10
+        });
+        var main_recommended_exclusive = new Swiper('#main-recommended-exclusive .recommended-chart', {
+            navigation: {
+                nextEl: '#main-recommended-exclusive .swiper-button-next',
+                prevEl: '#main-recommended-exclusive .swiper-button-prev'
+            },
+            spaceBetween: 10
+        });
     </script>
 
     <script>
@@ -1160,38 +1420,54 @@
             query: '가',
             target: 'title',
             size: 50
-        })
+        });
         const mainRankedTrendingParams = new URLSearchParams({
             query: '나',
             target: 'title',
             size: 50
-        })
+        });
         const mainRecommendedDiscoveryParams = new URLSearchParams({
             query: '다',
             target: 'title',
             size: 50
-        })
+        });
         const mainPromotionsEventParams = new URLSearchParams({
             query: '라',
             target: 'title',
             size: 50
-        })
+        });
         const mainRankedBestParams = new URLSearchParams({
             query: '마',
             target: 'title',
             size: 50
-        })
+        });
         const mainRecommendedNewParams = new URLSearchParams({
             query: '바',
             target: 'title',
             size: 50
-        })
+        });
         const mainRecommendedOdysseyParams = new URLSearchParams({
             query: '사',
             target: 'title',
             size: 50
-        })
+        });
+        const mainSpecialPromotionsParams = new URLSearchParams({
+            query: '자',
+            target: 'title',
+            size: 50
+        });
+        const mainMiscNovelsParams = new URLSearchParams({
+            query: '아',
+            target: 'title',
+            size: 50
+        });
+        const mainRecommendedExclusiveParams = new URLSearchParams({
+            query: '차',
+            target: 'title',
+            size: 50
+        });
         const randomColors = ['#ff3d24', '#1e9eff', '#6c8158', '#c51f54', '#042065', '#583228', '#7374b5', '#781615', '#2f3a5a'];
+        const ridiOnly = `<div class="ridi-only"><svg width="39" height="12" viewBox="0 0 39 12" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M30.8125 2.45874H32.4351L34.0385 5.31006H34.1057L35.6996 2.45874H37.3222L34.7874 6.71744V9.07526H33.3472V6.71744L30.8125 2.45874Z" fill="white"></path><path d="M27.5288 9.07526V2.45874H28.969V7.94204H31.4758V9.07526H27.5288Z" fill="white"></path><path d="M26.161 2.45874V9.07526H24.9128L21.8596 4.87139H21.802V9.07526H20.3618V2.45874H21.6292L24.6632 6.66261H24.7304V2.45874H26.161Z" fill="white"></path><path d="M19.192 5.76696C19.192 7.92373 17.7806 9.16661 15.9467 9.16661C14.0937 9.16661 12.6919 7.91459 12.6919 5.76696C12.6919 3.61019 14.0937 2.36731 15.9467 2.36731C17.7806 2.36731 19.192 3.61019 19.192 5.76696ZM17.723 5.76696C17.723 4.35044 17.0221 3.58278 15.9467 3.58278C14.8714 3.58278 14.1609 4.35044 14.1609 5.76696C14.1609 7.18348 14.8714 7.95114 15.9467 7.95114C17.0221 7.95114 17.723 7.18348 17.723 5.76696Z" fill="white"></path><path d="M7.44745 6.81373C8.49856 6.50105 9.39026 5.54721 9.39026 4.00434C9.39026 2.12036 8.0598 0.781208 6.14855 0.920177L2.68115 1.16811L2.68115 9.51415L4.60977 9.8442V6.93374H5.36732L6.99133 10.2674L9.45497 10.6954L7.44745 6.81215V6.81373ZM5.7461 5.1761L4.60819 5.16031V2.85311L5.77135 2.79784C6.6457 2.75678 7.12706 3.21948 7.10812 3.99329C7.09076 4.71182 6.59046 5.17926 5.74452 5.17768L5.7461 5.1761Z" fill="white"></path></svg></div>`;
 
         async function bookData(params, elementId, displayType) {
             try {
@@ -1208,7 +1484,7 @@
                 }
 
                 const data = await response.json();
-                console.log(data);
+                console.log(displayType, data);
 
                 if (data.documents.length > 0 && displayType > 0) {
                     // displayType == 1: #main-slider
@@ -1216,11 +1492,13 @@
                     // displayType == 3: #main-recommended-discovery
                     // displayType == 4: #main-recommended-new
                     // displayType == 5: #main-promotions-event
+                    // displayType == 6: #main-special-promotions
+                    // displayType == 7: #main-misc-novels
 
                     let filteredData = data.documents.filter((book)=>{
-                            return book.thumbnail != '' && book.contents !='';
+                            return book.thumbnail != '' && book.contents !='' && book.authors.length > 0;
                         });
-                    let itemClass = displayType == 1 ? "main-slider" : displayType == 2 ? "ranked" : displayType == 5 ? "promotions" : "recommended";
+                    let itemClass = displayType == 1 ? "main-slider" : displayType == 2 ? "ranked" : displayType == 5 || displayType == 6 ? "promotions" : displayType == 7 ? "misc" : "recommended";
                     const bookItems = document.querySelectorAll(`${elementId} .${itemClass}-item`)
 
                     for (let i=0; i<bookItems.length; i++) {
@@ -1230,7 +1508,7 @@
                         let ratingCount = "";
                         let hasRating = false;
                         let rating = `<svg width="1em" height="1em" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M5.5 0L7.31151 3.30313L11 4.025L8.44643 6.75938L8.90476 10.5L5.5 8.90312L2.09524 10.5L2.55357 6.75938L0 4.00313L3.68849 3.30313L5.5 0Z" fill="currentColor"></path></svg>`;
-                        if (displayType != 1 && displayType != 3 && displayType != 5) {
+                        if (displayType == 2 || displayType == 4) {
                             if (filteredData[i].salePrice == -1) rating += " 0";
                             else {
                                 ratingCount = "(" + parseInt(filteredData[i].price / 150) + ")";
@@ -1243,7 +1521,7 @@
                             }
                         }
 
-                        if (displayType == 2) author = filteredData[i].authors.length == 1 ?  filteredData[i].authors[0] : filteredData[i].authors[0] + " 외 " +  (filteredData[i].authors.length-1) + "명";
+                        if (displayType == 2 || displayType == 7) author = filteredData[i].authors.length == 1 ?  filteredData[i].authors[0] : filteredData[i].authors[0] + " 외 " +  (filteredData[i].authors.length-1) + "명";
                         else if (displayType != 3 && displayType != 5) author = filteredData[i].authors.join(", ");
 
                         if (displayType == 1) {
@@ -1260,7 +1538,7 @@
                         else if (displayType == 5) {
                             bookItem += `
                                 <a href="${filteredData[i].url}" class="${itemClass}-item-content">
-                                    <div class="${itemClass}-event-text">
+                                    <div class="${itemClass}-event-desc">
                                         <p>${filteredData[i].title}</p>
                                     </div>
                                     <div class="${itemClass}-event-img">
@@ -1269,10 +1547,37 @@
                                 </a>`;
                             bookItems[i].style.backgroundColor = randomColors[Math.floor(Math.random() * randomColors.length)];
                         }
+                        else if (displayType == 6) {
+                            bookItem += `
+                                <a href="${filteredData[i].url}" class="${itemClass}-item-content">
+                                    <div class="${itemClass}-img">
+                                        <img src="${filteredData[i].thumbnail}">
+                                    </div>
+                                    <div class="${itemClass}-img-bg" style="background-color: ${randomColors[Math.floor(Math.random() * randomColors.length)]};"></div>
+                                    <div class="${itemClass}-desc">
+                                        <p class="${itemClass}-title">${filteredData[i].title}</p>
+                                        <p class="${itemClass}-author">${author}</p>
+                                    </div>
+                                </a>`;
+                        }
+                        else if (displayType == 7) {
+                            let randomColor = randomColors[Math.floor(Math.random() * randomColors.length)];
+                            bookItem += `
+                                <a href="${filteredData[i].url}" class="${itemClass}-item-content">
+                                    <div class="${itemClass}-desc" style="background-image: linear-gradient(to top, ${randomColor}, rgba(255, 255, 255, 0)), linear-gradient(to top, ${randomColor}, rgba(255, 255, 255, 0));">
+                                        <p class="${itemClass}-title">${filteredData[i].title}</p>
+                                        <p class="${itemClass}-author">${author}</p>
+                                    </div>
+                                </a>`;
+                            bookItems[i].style.background = `url("${filteredData[i].thumbnail}")`;
+                        }
                         else {
                             bookItem += `
                                 <div class="${itemClass}-book-img">
-                                    <a href="${filteredData[i].url}"><img src="${filteredData[i].thumbnail}"></a>
+                                    <a href="${filteredData[i].url}">
+                                        ${elementId == "#main-recommended-exclusive" ? ridiOnly : ''}
+                                        <img src="${filteredData[i].thumbnail}">
+                                    </a>
                                 </div>
                                 ${displayType == 2 ? `<div class="${itemClass}-book-rank">${(i+1)}</div>` : ''}
                                 <div class="${itemClass}-book-desc">
@@ -1299,11 +1604,36 @@
         bookData(mainRecommendedDiscoveryParams, '#main-recommended-discovery', 3);
         bookData(mainRecommendedNewParams, '#main-recommended-new', 4);
         bookData(mainRecommendedOdysseyParams, '#main-recommended-odyssey', 4);
+        bookData(mainRecommendedExclusiveParams, '#main-recommended-exclusive', 4);
         bookData(mainPromotionsEventParams, '#main-promotions-event', 5);
+        bookData(mainSpecialPromotionsParams, '#main-special-promotions', 6);
+        bookData(mainMiscNovelsParams, '#main-misc-novels', 7);
 
     </script>
     
     <script>
+        const backToTop = document.getElementById("back-to-top");
+        backToTop.addEventListener("click", () => {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+
+        const headerNavLinks = document.querySelectorAll(".header-content .header-bottom-row .header-categories>ul>li a");
+        for (let i=0; i<4; i++)
+        headerNavLinks[i].addEventListener('click', function() {
+            document.querySelectorAll(".header-content .header-bottom-row .header-categories>ul>li a").forEach(nav => nav.classList.remove('active'));
+            this.classList.add('active');
+        });
+
+        document.querySelectorAll("#main-nav ul li a").forEach(link => {
+            link.addEventListener('click', function() {
+                document.querySelectorAll("#main-nav ul li a").forEach(nav => nav.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
         function toggleFooterCreditsDropdown() {
             const content = document.querySelector(".footer-credits-dropdown-content");
             if (content.style.display == "none" || !content.style.display) content.style.display = "block";

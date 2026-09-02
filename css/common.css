@@ -91,17 +91,26 @@ header {
     height: 100%;
     align-items: center;
 }
-.header-content .header-bottom-row .header-categories>ul>li {
+.header-content .header-bottom-row .header-categories>ul>li a {
     height: 100%;
-    display: flex;
     align-items: center;
-    padding-right: 20px;
+    margin-right: 20px;
     border-radius: 100px;
     color: #333;
     font-size: 16px;
     font-weight: 600;
     line-height: 19px;
     letter-spacing: -0.01em;
+}
+.header-content .header-bottom-row .header-categories>ul>li a:hover {
+    opacity: 0.5;
+}
+.header-content .header-bottom-row .header-categories>ul>li a.active {
+    color: #1e9eff;
+}
+.header-content .header-bottom-row .header-categories>ul>li a.active:hover {
+    cursor: default;
+    opacity: 1;
 }
 .header-content .header-bottom-row .header-all-categories>ul>li {
     height: 100%;
@@ -127,9 +136,6 @@ header {
     font-size: 19px;
     position: relative;
     top: 4px;
-}
-.header-content .header-bottom-row .header-categories>ul>li:hover {
-    opacity: 0.5;
 }
 .header-content .header-bottom-row .header-all-categories {
     display: flex;
