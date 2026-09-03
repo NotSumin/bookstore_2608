@@ -692,7 +692,7 @@
 
                         if (displayType == 1) {
                             bookItem += `
-                                <a href="/sub.html?bookId=${bookId}&title=${queryTitle}" class="${itemClass}-item-content">
+                                <a href="./sub.html?bookId=${bookId}&title=${queryTitle}" class="${itemClass}-item-content">
                                     <div class="main-slider-img"><img src="${filteredData[i].thumbnail}"></div>
                                     <div class="main-slider-desc">
                                         <p class="main-slider-title">${filteredData[i].title}</p>
@@ -703,7 +703,7 @@
                         }
                         else if (displayType == 5) {
                             bookItem += `
-                                <a href="/sub.html?bookId=${bookId}&title=${queryTitle}" class="${itemClass}-item-content">
+                                <a href="./sub.html?bookId=${bookId}&title=${queryTitle}" class="${itemClass}-item-content">
                                     <div class="${itemClass}-event-desc">
                                         <p>${filteredData[i].title}</p>
                                     </div>
@@ -715,7 +715,7 @@
                         }
                         else if (displayType == 6) {
                             bookItem += `
-                                <a href="/sub.html?bookId=${bookId}&title=${queryTitle}" class="${itemClass}-item-content">
+                                <a href="./sub.html?bookId=${bookId}&title=${queryTitle}" class="${itemClass}-item-content">
                                     <div class="${itemClass}-img">
                                         <img src="${filteredData[i].thumbnail}">
                                     </div>
@@ -729,7 +729,7 @@
                         else if (displayType == 7) {
                             let randomColor = randomColors[Math.floor(Math.random() * randomColors.length)];
                             bookItem += `
-                                <a href="/sub.html?bookId=${bookId}&title=${queryTitle}" class="${itemClass}-item-content">
+                                <a href="./sub.html?bookId=${bookId}&title=${queryTitle}" class="${itemClass}-item-content">
                                     <div class="${itemClass}-desc" style="background-image: linear-gradient(to top, ${randomColor}, rgba(255, 255, 255, 0)), linear-gradient(to top, ${randomColor}, rgba(255, 255, 255, 0));">
                                         <p class="${itemClass}-title">${filteredData[i].title}</p>
                                         <p class="${itemClass}-author">${author}</p>
@@ -740,7 +740,7 @@
                         else {
                             bookItem += `
                                 <div class="${itemClass}-book-img">
-                                    <a href="/sub.html?bookId=${bookId}&title=${queryTitle}">
+                                    <a href="./sub.html?bookId=${bookId}&title=${queryTitle}">
                                         ${elementId == "#main-recommended-exclusive" ? ridiOnly : ''}
                                         <img src="${filteredData[i].thumbnail}">
                                     </a>
@@ -748,7 +748,7 @@
                                 ${displayType == 2 ? `<div class="${itemClass}-book-rank">${(i+1)}</div>` : ''}
                                 <div class="${itemClass}-book-desc">
                                     <p class="book-title">
-                                        <a href="/sub.html?bookId=${bookId}&title=${queryTitle}">${filteredData[i].title}</a>
+                                        <a href="./sub.html?bookId=${bookId}&title=${queryTitle}">${filteredData[i].title}</a>
                                     </p>
                                     ${displayType != 3 ? `<p class="book-author"><a href="#">${author}</a></p>
                                         <p class="book-rating"><span ${hasRating ? `class="red-rating"` : ''}>${rating}</span> ${hasRating ? ratingCount : ''}</p>` : ''}
