@@ -309,6 +309,10 @@
 .book-rating .red-rating {
     color: #ff3d24;
 }
+.book-rating svg {
+    position: relative;
+    top: 2px;
+}
 
 #main-recommended-discovery {
     height: 400px;

@@ -1489,7 +1489,7 @@
                         let hasRating = false;
                         let rating = `<svg width="1em" height="1em" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M5.5 0L7.31151 3.30313L11 4.025L8.44643 6.75938L8.90476 10.5L5.5 8.90312L2.09524 10.5L2.55357 6.75938L0 4.00313L3.68849 3.30313L5.5 0Z" fill="currentColor"></path></svg>`;
                         if (displayType == 2 || displayType == 4) {
-                            if (filteredData[i].salePrice == -1) rating += " 0";
+                            if (filteredData[i].sale_price == -1) rating += " 0";
                             else {
                                 ratingCount = "(" + parseInt(filteredData[i].price / 150) + ")";
                                 for (let j=0; j<filteredData[i].price.toString().length; j++) {
