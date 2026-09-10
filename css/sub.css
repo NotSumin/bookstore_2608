@@ -658,7 +658,9 @@ body {
     display: flex;
     justify-content: space-between;
 }
-.title-row h3 {
+.title-row .chart-title {
+    font-weight: 700;
+    font-size: 18px;
     align-self: center;
 }
 .title-row a {
@@ -666,7 +668,7 @@ body {
     color: #333;
     font-size: small;
 }
-.title-row a h4 {
+.title-row a .see-more {
     font-weight: 500;
     color: #aaa;
     font-size: 14px;
