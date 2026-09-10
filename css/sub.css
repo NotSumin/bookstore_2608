@@ -487,6 +487,9 @@ body {
     font-size: 16px;
     font-weight: 500;
     color: #aaa;
+    padding-bottom: 40px;
+    margin-bottom: 20px;
+    border-bottom: rgba(88, 88, 88, 0.2) 1px solid;
 }
 #sub-item-reviews .sub-item-review-comments .sub-item-review-comment {
     width: 100%;
@@ -579,24 +582,6 @@ body {
     width: 12px;
     height: 12px;
 }
-
-/* <div class="sub-item-review-comment-rating">${reviewStarSVGRed}${reviewStarSVGRed}${reviewStarSVGRed}${reviewStarSVGRed}${i % 3 == 1 ?reviewStarSVGGray: reviewStarSVGRed}</div>
-    <div class="sub-item-review-comment-message">${reviewCommentList[i]['comment']}</div>
-    <div class="sub-item-review-comment-details">
-        <div class="sub-item-review-comment-user">
-            <p>${reviewCommentList[i]['username']}*</p>
-            <div class="sub-item-review-comment-user-actions">
-                <p>${reviewCommentList[i]['date']}</p>
-                <button class="sub-item-review-comment-user-actions-btn">신고</button>
-                <div class="sub-item-review-comment-user-actions-dot-divider"></div>
-                <button class="sub-item-review-comment-user-actions-btn">차단</button>
-            </div>
-        </div>
-        <div class="sub-item-review-comment-actions">
-            <button class="sub-item-review-comment-actions-btn">댓글 0</button>
-            <button class="sub-item-review-comment-actions-btn">0 <svg width="1em" height="1em" viewBox="0 0 13 13"><path d="M5.45042 1.18981C5.45042 0.932079 5.65934 0.723145 5.91708 0.723145H6.67091C7.8055 0.723145 8.76174 1.60478 8.76174 2.73948V4.96676H10.1449C11.3518 4.96676 12.2983 6.05315 12.0176 7.24085C12.0133 7.25881 12.0081 7.27651 12.0017 7.29384L10.2747 12.0135C10.2074 12.1975 10.0324 12.3199 9.83648 12.3199H0.633659C0.375926 12.3199 0.166992 12.1109 0.166992 11.8532V5.62192C0.166992 5.36418 0.375926 5.15525 0.633659 5.15525H2.97713C4.39349 5.15525 5.45042 4.18688 5.45042 2.94219V1.18981ZM6.38375 1.65647V2.94219C6.38375 4.63712 5.0686 5.86195 3.4438 6.06031V11.3866H9.51031L11.1146 7.00197C11.2269 6.45788 10.7924 5.9001 10.1449 5.9001H8.29508C8.03735 5.9001 7.82841 5.69116 7.82841 5.43343V2.73948C7.82841 2.16106 7.33182 1.65647 6.67091 1.65647H6.38375ZM2.51046 11.3866V6.08858H1.10033V11.3866H2.51046Z" fill="#787878"></path></svg></button>
-        </div>
-    </div> */
 
 .sub-also {
     height: 390px;
