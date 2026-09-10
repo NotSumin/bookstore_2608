@@ -94,6 +94,7 @@ body {
 }
 #sub-item-main .sub-item-main-desc .sub-item-rating .red-rating {
     color: #dc3232;
+    cursor: pointer;
 }
 #sub-item-main .sub-item-main-desc .sub-item-rating svg {
     position: relative;

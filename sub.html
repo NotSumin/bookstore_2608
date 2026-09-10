@@ -436,6 +436,11 @@
                     `;
                     subItemContent.innerHTML = subItemContentHTML;
 
+                    const subItemRating = document.querySelector('#sub-item-main .sub-item-rating .red-rating');
+                    subItemRating.addEventListener('click', function() {
+                        document.getElementById("sub-item-reviews").scrollIntoView({ behavior: "smooth" });
+                    });
+
                     const subItemContentMask = document.querySelectorAll('#sub-item-content .sub-item-content-mask')[0];
                     const subItemContentBtn = document.querySelectorAll('#sub-item-content .sub-item-content-mask button')[0];
 
