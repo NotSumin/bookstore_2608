@@ -25,6 +25,7 @@ body {
     border-right: rgba(88, 88, 88, 0.2) 1px solid;
 }
 .sub-sidebar {
+    padding: 30px 0 30px 20px;
     height: 100%;
 }
 
@@ -325,9 +326,12 @@ body {
 #sub-item-content {
     width: 100%;
     height: 160px;
-    max-height: 1000px;
     overflow: hidden;
     position: relative;
+    margin-bottom: 60px;
+}
+#sub-item-content.active {
+    height: auto;
 }
 #sub-item-content .sub-item-content-title {
     font-size: 20px;
@@ -339,7 +343,7 @@ body {
     margin-bottom: 12px;
 }
 #sub-item-content .sub-item-content-desc {
-
+    margin-bottom: 20px;
 }
 #sub-item-content .sub-item-content-mask {
     width: 100%;
@@ -367,6 +371,12 @@ body {
     opacity: 0.5;
     transition: 0.3s;
 }
+#sub-item-content .sub-item-content-mask button svg {
+    position: relative;
+    top: 2px;
+    rotate: 90deg;
+    margin-left: 4px;
+}
 #sub-item-content .sub-item-content-mask.active {
     width: 100%;
     height: 50px;
@@ -376,9 +386,368 @@ body {
     display: flex;
     align-items: flex-end;
 }
-#sub-item-content .sub-item-content-mask button svg {
+#sub-item-content .sub-item-content-mask.active svg {
+    rotate: -90deg;
+}
+
+#sub-item-reviews {
+    margin-bottom: 60px;
+}
+#sub-item-reviews .red-rating {
+    color: #dc3232
+}
+#sub-item-reviews .gray-rating {
+    color: #e6e6e6 !important;
+}
+#sub-item-reviews .sub-item-review-header {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+#sub-item-reviews .sub-item-review-score {
+    height: 96px;
+    display: flex;
+    align-items: center;
+    padding-bottom: 40px;
+    margin-bottom: 40px;
+    border-bottom: rgba(88, 88, 88, 0.2) 1px solid;
+}
+#sub-item-reviews .sub-item-review-score .sub-item-review-rating {
+    font-size: 48px;
+    font-weight: 700;
+    width: 90px;
+    line-height: 56px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+#sub-item-reviews .sub-item-review-score .sub-item-review-stars {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 699px;
+    height: 100%;
+}
+#sub-item-reviews .sub-item-review-score .sub-item-review-stars p {
+    font-size: 15px;
+    font-weight: 700;
+    height: 28px;
+    display: flex;
+    align-items: center;
+}
+#sub-item-reviews .sub-item-review-score .sub-item-review-stars .sub-item-review-star-container {
+    display: flex;
+    align-items: center;
+    height: 28px;
+}
+.sub-item-review-star-container>* {
+    margin-right: 4px;
+}
+#sub-item-reviews .sub-item-review-score .sub-item-review-stars .sub-item-review-star-container svg {
+    width: 16px;
+    height: 16px;
+    color: #dc3232;
+}
+#sub-item-reviews .sub-item-review-score .sub-item-review-stars .sub-item-review-star-container .sub-item-review-partial-star {
+    display: flex;
+    height: 16px;
+}
+#sub-item-reviews .sub-item-review-score .sub-item-review-stars .sub-item-review-star-container .sub-item-review-partial-star svg {
+    position: absolute;
+}
+#sub-item-reviews .sub-item-review-score .sub-item-review-stars .sub-item-review-star-container .sub-item-review-partial-star svg:nth-of-type(2) {
+    color: #e6e6e6;
+}
+#sub-item-reviews .sub-item-review-score .sub-item-review-count {
+    width: 90px;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+#sub-item-reviews .sub-item-review-score .sub-item-review-count p {
+    height: 28px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #888;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+#sub-item-reviews .sub-item-review-comments {
+    width: 100%;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-no-comments {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    color: #aaa;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: rgba(88, 88, 88, 0.2) 1px solid;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-rating {
+    width: 100%;
+    display: flex;
+    margin-bottom: 6px;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-rating svg {
+    width: 12px;
+    height: 12px;
+    margin-right: 2px;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-message {
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    height: 50px;
+    margin-bottom: 6px;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details .sub-item-review-comment-user {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    font-weight: 500;
+    color: #aaa;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details .sub-item-review-comment-user>p {
+    margin-bottom: 4px;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details .sub-item-review-comment-user .sub-item-review-comment-user-actions {
+    display: flex;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details .sub-item-review-comment-user .sub-item-review-comment-user-actions p::after {
+    content: "|";
+    font-size: 12px;
+    margin-left: 8px;
+    color: rgba(88, 88, 88, 0.2);
+    position: relative;
+    bottom: 2px;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details .sub-item-review-comment-user .sub-item-review-comment-user-actions .sub-item-review-comment-user-actions-btn {
+    margin-left: 8px;
+    background: none;
+    border: none;
+    font-size: 14px;
+    font-weight: 500;
+    color: #aaa;
+    cursor: pointer;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details .sub-item-review-comment-user .sub-item-review-comment-user-actions .sub-item-review-comment-user-actions-dot-divider::after {
+    content: ".";
+    font-size: 12px;
+    margin-left: 8px;
+    color: rgba(88, 88, 88, 0.2);
+    position: relative;
+    bottom: 4px;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details .sub-item-review-comment-actions {
+    display: flex;
+    align-items: flex-end;;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details .sub-item-review-comment-actions .sub-item-review-comment-actions-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 62px;
+    height: 32px;
+    background-color: white;
+    border: rgba(88, 88, 88, 0.2) 1px solid;
+    border-radius: 5px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #888;
+    cursor: pointer;
+    margin-left: 8px;
+}
+#sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details .sub-item-review-comment-actions .sub-item-review-comment-actions-btn svg {
+    width: 12px;
+    height: 12px;
+}
+
+/* <div class="sub-item-review-comment-rating">${reviewStarSVGRed}${reviewStarSVGRed}${reviewStarSVGRed}${reviewStarSVGRed}${i % 3 == 1 ?reviewStarSVGGray: reviewStarSVGRed}</div>
+    <div class="sub-item-review-comment-message">${reviewCommentList[i]['comment']}</div>
+    <div class="sub-item-review-comment-details">
+        <div class="sub-item-review-comment-user">
+            <p>${reviewCommentList[i]['username']}*</p>
+            <div class="sub-item-review-comment-user-actions">
+                <p>${reviewCommentList[i]['date']}</p>
+                <button class="sub-item-review-comment-user-actions-btn">신고</button>
+                <div class="sub-item-review-comment-user-actions-dot-divider"></div>
+                <button class="sub-item-review-comment-user-actions-btn">차단</button>
+            </div>
+        </div>
+        <div class="sub-item-review-comment-actions">
+            <button class="sub-item-review-comment-actions-btn">댓글 0</button>
+            <button class="sub-item-review-comment-actions-btn">0 <svg width="1em" height="1em" viewBox="0 0 13 13"><path d="M5.45042 1.18981C5.45042 0.932079 5.65934 0.723145 5.91708 0.723145H6.67091C7.8055 0.723145 8.76174 1.60478 8.76174 2.73948V4.96676H10.1449C11.3518 4.96676 12.2983 6.05315 12.0176 7.24085C12.0133 7.25881 12.0081 7.27651 12.0017 7.29384L10.2747 12.0135C10.2074 12.1975 10.0324 12.3199 9.83648 12.3199H0.633659C0.375926 12.3199 0.166992 12.1109 0.166992 11.8532V5.62192C0.166992 5.36418 0.375926 5.15525 0.633659 5.15525H2.97713C4.39349 5.15525 5.45042 4.18688 5.45042 2.94219V1.18981ZM6.38375 1.65647V2.94219C6.38375 4.63712 5.0686 5.86195 3.4438 6.06031V11.3866H9.51031L11.1146 7.00197C11.2269 6.45788 10.7924 5.9001 10.1449 5.9001H8.29508C8.03735 5.9001 7.82841 5.69116 7.82841 5.43343V2.73948C7.82841 2.16106 7.33182 1.65647 6.67091 1.65647H6.38375ZM2.51046 11.3866V6.08858H1.10033V11.3866H2.51046Z" fill="#787878"></path></svg></button>
+        </div>
+    </div> */
+
+.sub-also {
+    height: 390px;
+    position: relative;
+    margin-bottom: 20px;
+    width: 100%;
+}
+.sub-also .sub-chart {
+    width: 100%;
+}
+.sub-also .sub-chart .swiper-wrapper .swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.sub-also .sub-chart .sub-chart-item {
+    width: 140px;
+    height: 320px; 
+}
+.sub-also .sub-chart .sub-chart-item .sub-chart-book-img {
+    width: 140px;
+    height: 204px;
+    margin-bottom: 10px;
+}
+.sub-also .sub-chart .sub-chart-item .sub-chart-book-img img {
+    width: 140px;
+    height: 204px;
+    border-radius: 5px;
+}
+.sub-also .sub-chart .sub-chart-item .sub-chart-book-desc {
+    text-align: left;
+}
+.sub-also .sub-chart-book-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;  
+    width: 100%;
+    max-height: 48px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-size: 16px;
+}
+.sub-also .sub-chart-book-author {
+    font-size: small;
+    color: #888;
+    margin-top: 2px;
+    white-space: nowrap;
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.sub-also .sub-chart-book-author a {
+    color: #888;
+}
+.sub-also .sub-chart-book-author a:hover {
+    opacity: 0.5;
+}
+.sub-also .sub-chart-book-rating {
+    font-size: small;
+    margin-top: 2px;
+    color: #888;
+}
+.sub-also .sub-chart-book-rating .red-rating {
+    color: #ff3d24;
+}
+.sub-also .sub-chart-book-rating svg {
     position: relative;
     top: 2px;
-    rotate: 90deg;
-    margin-left: 4px;
+}
+
+.title-row {
+    height: 30px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.title-row h3 {
+    align-self: center;
+}
+.title-row a {
+    align-self: flex-end;
+    color: #333;
+    font-size: small;
+}
+.title-row a h4 {
+    font-weight: 500;
+    color: #aaa;
+    font-size: 14px;
+}
+
+.swiper-button-next, .swiper-button-prev {
+    color: #333 !important;
+    width: 20px;
+    height: 20px;
+    background-color: white;
+    padding: 14px;
+    border-radius: 50%;
+    box-shadow: #333 0 0 2px;
+}
+.swiper-button-next {
+    right: -20px !important;
+}
+.swiper-button-prev {
+    left: -20px !important;
+}
+.swiper-button-next:hover, .swiper-button-prev:hover {
+    color: rgba(33, 33, 33, 0.5) !important;
+}
+.swiper-button-disabled {
+    display: none !important;
+}
+.sub-also .swiper-button-next, .sub-also .swiper-button-prev {
+    top: 142px !important;
+}
+
+.sub-sidebar .sidebar-header {
+    display: block;
+    width: 100%;
+    font-weight: 700;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+.sub-sidebar .sidebar-header:hover {
+    opacity: 0.5;
+    transition: 0.3s;
+}
+.sub-sidebar .sidebar-header svg {
+    position: relative;
+    top: 2px;
+}
+.sub-sidebar ol {
+    counter-reset: no-dot;
+    font-size: 14px;
+}
+.sub-sidebar li {
+    counter-increment: no-dot;
+    margin-bottom: 5px;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.sub-sidebar ol li::before {
+    display: inline-block;
+    content: counters(no-dot, '');
+    color: #dc3232;
+    width: 3em;
+    font-weight: 700;
+    cursor: pointer;
+}
+.sub-sidebar ol li:hover a {
+    opacity: 0.5;
+    transition: 0.3s;
 }

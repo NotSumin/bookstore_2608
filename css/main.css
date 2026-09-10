@@ -4,25 +4,6 @@
     display: flex;
 } */
 
-#back-to-top {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 58px;
-    height: 58px;
-    background-color: white;
-    border-radius: 50%;
-    box-shadow: #333 0 0 2px;
-    position: fixed;
-    bottom: 30px;
-    right: 30px;
-    cursor: pointer;
-}
-#back-to-top svg {
-    width: 30px;
-    height: 30px;
-}
-
 #main-nav {
     height: 50px;
 }
@@ -68,7 +49,9 @@
     font-size: small;
 }
 .title-row a h4 {
-    font-weight: 400;
+    font-weight: 500;
+    color: #aaa;
+    font-size: 14px;
 }
 
 #main-slider .swiper {
