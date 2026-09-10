@@ -538,12 +538,13 @@ body {
     content: "|";
     font-size: 12px;
     margin-left: 8px;
+    margin-right: 4px;
     color: rgba(88, 88, 88, 0.2);
     position: relative;
     bottom: 2px;
 }
 #sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details .sub-item-review-comment-user .sub-item-review-comment-user-actions .sub-item-review-comment-user-actions-btn {
-    margin-left: 8px;
+    margin-left: 4px;
     background: none;
     border: none;
     font-size: 14px;
@@ -554,7 +555,7 @@ body {
 #sub-item-reviews .sub-item-review-comments .sub-item-review-comment .sub-item-review-comment-details .sub-item-review-comment-user .sub-item-review-comment-user-actions .sub-item-review-comment-user-actions-dot-divider::after {
     content: ".";
     font-size: 12px;
-    margin-left: 8px;
+    margin-left: 4px;
     color: rgba(88, 88, 88, 0.2);
     position: relative;
     bottom: 4px;
