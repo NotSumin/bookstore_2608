@@ -472,7 +472,7 @@
     </script>
 
     <script>
-        const REST_API_KEY = "039da5331832cfcf058097c1f635d549";
+        
         const mainSliderParams = new URLSearchParams({
             query: '가',
             target: 'title',
@@ -531,7 +531,7 @@
                 const response = await fetch(`https://dapi.kakao.com/v3/search/book?${params}`, {
                     method: 'GET',
                     headers: {
-                        Authorization: `KakaoAK ${REST_API_KEY}`
+                        Authorization: `KakaoAK ${process.env.REST_API_KEY}`
                     }
                 });
                 let queryTitle = params.get('query');
