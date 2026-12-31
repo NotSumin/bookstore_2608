@@ -528,14 +528,8 @@
 
         async function bookData(params, elementId, displayType) {
             try {
-                const response = await fetch(`https://dapi.kakao.com/v3/search/book?${params}`, {
-                    method: 'GET',
-                    headers: {
-                        Authorization: `KakaoAK ${process.env.REST_API_KEY}`
-                    }
-                });
+                const response = await fetch(`/api/books?${params}`);
                 let queryTitle = params.get('query');
-                console.log(response);
 
                 if (!response.ok) {
                     throw new Error('HTTP 오류 - 상태코드: ' + response.status)
